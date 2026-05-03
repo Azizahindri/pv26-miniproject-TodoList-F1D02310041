@@ -182,7 +182,7 @@ class AboutDialog(QDialog):
             "<b>Versi Aplikasi &nbsp;&nbsp;:</b> 1.0.0"
         )
         info.setAlignment(Qt.AlignCenter)
-        info.setStyleSheet("color: #e2e8f0; line-height: 1.8;")
+        info.setStyleSheet("color: #FF0000; line-height: 1.8;")
         layout.addWidget(info)
 
         btn = QPushButton("Tutup")

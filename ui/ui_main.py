@@ -203,7 +203,6 @@ class MainWindow(QMainWindow):
         return hl
 
     def _build_identitas(self):
-        """Label identitas mahasiswa — tidak dapat diedit."""
         lbl = QLabel(f"👤  {NAMA}   |   NIM: {NIM}   |   TaskFlow v1.0")
         lbl.setObjectName("labelIdentitas")
         lbl.setAlignment(Qt.AlignCenter)
