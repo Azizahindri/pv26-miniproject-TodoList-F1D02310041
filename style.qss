@@ -1,0 +1,372 @@
+QMainWindow, QDialog {
+    background-color: #fff5f8;
+    color: #5c2d4a;
+    font-family: "Segoe UI", "Arial", sans-serif;
+    font-size: 13px;
+}
+
+QWidget {
+    background-color: #fff5f8;
+    color: #5c2d4a;
+}
+
+QMenuBar {
+    background-color: #ffe4ef;
+    color: #a0446e;
+    border-bottom: 1px solid #ffb3d1;
+    padding: 2px 0;
+    font-size: 12px;
+}
+
+QMenuBar::item:selected {
+    background-color: #ffb3d1;
+    color: #880044;
+}
+
+QMenu {
+    background-color: #fff0f5;
+    color: #5c2d4a;
+    border: 1px solid #ffb3d1;
+    border-radius: 6px;
+    padding: 4px 0;
+}
+
+QMenu::item {
+    padding: 6px 24px;
+}
+
+QMenu::item:selected {
+    background-color: #f48fb1;
+    color: #ffffff;
+    border-radius: 4px;
+}
+
+QLabel {
+    color: #5c2d4a;
+    background: transparent;
+}
+
+QLabel#labelTitle {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e91e8c;
+    letter-spacing: 1px;
+}
+
+QLabel#labelSubtitle {
+    font-size: 11px;
+    color: #c48aaa;
+    letter-spacing: 0.5px;
+}
+
+QLabel#labelIdentitas {
+    font-size: 11px;
+    color: #c48aaa;
+    padding: 4px 8px;
+    border-top: 1px solid #ffb3d1;
+}
+
+QLabel#statTotal, QLabel#statSelesai, QLabel#statBerjalan, QLabel#statBelum {
+    background-color: #fff0f5;
+    border: 1px solid #ffb3d1;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    min-width: 80px;
+}
+
+QPushButton {
+    background-color: #f48fb1;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 18px;
+    font-size: 12px;
+    font-weight: bold;
+    min-width: 80px;
+}
+
+QPushButton:hover {
+    background-color: #e91e8c;
+}
+
+QPushButton:pressed {
+    background-color: #c2185b;
+}
+
+QPushButton#btnTambah {
+    background-color: #e91e8c;
+    color: #ffffff;
+    padding: 9px 20px;
+    font-size: 13px;
+}
+
+QPushButton#btnTambah:hover {
+    background-color: #c2185b;
+}
+
+QPushButton#btnEdit {
+    background-color: #ffcc80;
+    color: #7c4500;
+}
+
+QPushButton#btnEdit:hover {
+    background-color: #ffa726;
+}
+
+QPushButton#btnHapus {
+    background-color: #ef9a9a;
+    color: #7f0000;
+}
+
+QPushButton#btnHapus:hover {
+    background-color: #ef5350;
+    color: #ffffff;
+}
+
+QPushButton#btnReset {
+    background-color: #fce4ec;
+    color: #a0446e;
+    border: 1px solid #ffb3d1;
+}
+
+QPushButton#btnReset:hover {
+    background-color: #f8bbd0;
+}
+
+QPushButton[text="Simpan"] {
+    background-color: #e91e8c;
+    color: #ffffff;
+    padding: 10px 28px;
+    font-size: 14px;
+}
+
+QPushButton[text="Simpan"]:hover {
+    background-color: #c2185b;
+}
+
+QPushButton[text="Batal"] {
+    background-color: #fce4ec;
+    color: #a0446e;
+    border: 1px solid #ffb3d1;
+    padding: 10px 28px;
+    font-size: 14px;
+}
+
+QPushButton[text="Batal"]:hover {
+    background-color: #f8bbd0;
+}
+
+/* ========== TABLE WIDGET ========== */
+QTableWidget {
+    background-color: #ffffff;
+    alternate-background-color: #fff0f5;
+    color: #5c2d4a;
+    gridline-color: #ffb3d1;
+    border: 1px solid #ffb3d1;
+    border-radius: 8px;
+    selection-background-color: #f48fb1;
+    font-size: 12px;
+}
+
+QTableWidget::item {
+    padding: 8px 6px;
+    border-bottom: 1px solid #ffe4ef;
+}
+
+QTableWidget::item:selected {
+    background-color: #f48fb1;
+    color: #ffffff;
+}
+
+QHeaderView::section {
+    background-color: #fce4ec;
+    color: #e91e8c;
+    border: none;
+    border-bottom: 2px solid #f48fb1;
+    padding: 8px 6px;
+    font-weight: bold;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+/* ========== INPUT FIELDS ========== */
+QLineEdit, QTextEdit, QComboBox, QDateEdit {
+    background-color: #ffffff;
+    color: #5c2d4a;
+    border: 1px solid #ffb3d1;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 12px;
+    selection-background-color: #f48fb1;
+}
+
+QLineEdit:focus, QTextEdit:focus, QComboBox:focus, QDateEdit:focus {
+    border: 1.5px solid #e91e8c;
+    background-color: #fff5f8;
+}
+
+QLineEdit::placeholder {
+    color: #c48aaa;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #e91e8c;
+    width: 0;
+    height: 0;
+    margin-right: 6px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #fff0f5;
+    color: #5c2d4a;
+    border: 1px solid #ffb3d1;
+    selection-background-color: #f48fb1;
+    outline: none;
+}
+
+QDateEdit::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QDateEdit::down-arrow {
+    image: none;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #e91e8c;
+    width: 0;
+    height: 0;
+    margin-right: 6px;
+}
+
+QCalendarWidget {
+    background-color: #fff0f5;
+    color: #5c2d4a;
+}
+
+QCalendarWidget QAbstractItemView {
+    background-color: #fff0f5;
+    color: #5c2d4a;
+    selection-background-color: #f48fb1;
+}
+
+QScrollBar:vertical {
+    background: #fce4ec;
+    width: 8px;
+    margin: 0;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:vertical {
+    background: #f48fb1;
+    border-radius: 4px;
+    min-height: 30px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #e91e8c;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    background: #fce4ec;
+    height: 8px;
+    border-radius: 4px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #f48fb1;
+    border-radius: 4px;
+    min-width: 30px;
+}
+
+QGroupBox {
+    border: 1px solid #ffb3d1;
+    border-radius: 8px;
+    margin-top: 12px;
+    padding-top: 8px;
+    font-weight: bold;
+    color: #a0446e;
+    font-size: 11px;
+    background-color: #fff5f8;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 8px;
+    color: #e91e8c;
+}
+
+QFrame[frameShape="4"],
+QFrame[frameShape="5"] {
+    color: #ffb3d1;
+    background: #ffb3d1;
+}
+
+QStatusBar {
+    background-color: #ffe4ef;
+    color: #a0446e;
+    border-top: 1px solid #ffb3d1;
+    font-size: 11px;
+}
+
+QDialog {
+    background-color: #fff5f8;
+}
+
+QDialog QLabel {
+    font-size: 12px;
+    color: #a0446e;
+    font-weight: bold;
+}
+
+QMessageBox {
+    background-color: #fff0f5;
+    color: #5c2d4a;
+}
+
+QMessageBox QPushButton {
+    min-width: 80px;
+    padding: 7px 16px;
+}
+
+QToolTip {
+    background-color: #fce4ec;
+    color: #5c2d4a;
+    border: 1px solid #ffb3d1;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 11px;
+}
+
+QLabel#statTotal {
+    color: #e91e8c;
+    border-left: 3px solid #e91e8c;
+}
+QLabel#statSelesai {
+    color: #2e7d32;
+    border-left: 3px solid #66bb6a;
+}
+QLabel#statBerjalan {
+    color: #e65100;
+    border-left: 3px solid #ffa726;
+}
+QLabel#statBelum {
+    color: #c62828;
+    border-left: 3px solid #ef5350;
+}
