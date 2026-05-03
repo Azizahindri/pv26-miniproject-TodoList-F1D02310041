@@ -1,6 +1,6 @@
 # To-Do List App — TaskFlow Pro
 
-Aplikasi manajemen tugas desktop dibuat menggunakan Python dan PySide6, dengan penyimpanan data SQLite.
+Aplikasi TaskFlow merupakan aplikasi manajemen tugas yang bermanfaat untuk mencatat To-Do List. Aplikasi ini memungkinkan pengguna untuk mencatat, mengelola, dan memantau progress tugas sehari-hari secara terstruktur. Aplikasi dibangun menggunakan Python dengan framework antarmuka PySide6. Data tersimpan secara permanen menggunakan SQLite sehingga tidak hilang meskipun aplikasi ditutup.
 
 ---
 
